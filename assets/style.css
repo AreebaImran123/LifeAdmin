@@ -1,0 +1,127 @@
+
+/* Main application background */
+.stApp {
+    background-color: #F5F7F5;
+}
+
+/* Sidebar background */
+[data-testid="stSidebar"] {
+    background-color: #E6EFE9;
+}
+
+/* Main headings */
+h1, h2, h3 {
+    color: #26332C;
+}
+
+/* Metric cards */
+[data-testid="stMetric"] {
+    background-color: white;
+    padding: 18px;
+    border-radius: 12px;
+    border: 1px solid #E0E7E1;
+}
+
+
+/* =================================
+   LIFEADMIN DESIGN SYSTEM
+================================= */
+
+/* Main color variables */
+:root {
+    --primary-color: #2E7D5B;
+    --background-color: #F5F7F5;
+    --text-color: #26332C;
+    --card-color: #E6EFE9;
+
+    --success-color: #2E7D5B;
+    --warning-color: #E68A28;
+    --danger-color: #D64545;
+
+    --border-color: #DCE5DE;
+}
+
+/* Main application background */
+.stApp {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: Arial, sans-serif;
+}
+
+/* Main content area */
+.main .block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: var(--text-color) !important;
+    font-weight: 600;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: white;
+    border-right: 1px solid var(--border-color);
+}
+
+/* Buttons */
+.stButton > button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+/* Button hover */
+.stButton > button:hover {
+    background-color: #256849;
+    color: white;
+    border: none;
+}
+
+/* Input fields */
+.stTextInput input,
+.stTextArea textarea,
+.stDateInput input {
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+}
+
+/* Select boxes */
+.stSelectbox div[data-baseweb="select"] {
+    border-radius: 8px;
+}
+
+/* Cards and bordered containers */
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    background-color: white;
+    padding: 0.5rem;
+}
+
+/* Metric values */
+div[data-testid="stMetricValue"] {
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+/* Success messages */
+div[data-testid="stAlert"][kind="success"] {
+    border-left-color: var(--success-color);
+}
+
+/* Warning messages */
+div[data-testid="stAlert"][kind="warning"] {
+    border-left-color: var(--warning-color);
+}
+
+/* Error messages */
+div[data-testid="stAlert"][kind="error"] {
+    border-left-color: var(--danger-color);
+}
